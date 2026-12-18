@@ -5,3 +5,5 @@
 .resume-section h3 { letter-spacing: .02em; }
 .dev-icons .list-inline-item { cursor: default; }
 ::selection { background: #2c5f73; color: #fff; }
+.resume-bullets { padding-left: 1.1rem; margin-bottom: 0; }
+.resume-bullets li { margin-bottom: .3rem; }
