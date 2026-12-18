@@ -1,0 +1,161 @@
+/* scratch.css: stylesheet for the from-scratch page (no Bootstrap) */
+
+body {
+  margin: 0;
+  background-color: #f4efe3;
+  background-image: url("../images/topo.svg");
+  background-size: 400px 400px;
+  color: #2a2620;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+a { color: #b5402a; }
+a:hover { color: #1d2b33; }
+
+h1, h2, h3 {
+  font-family: "Trebuchet MS", "Gill Sans", sans-serif;
+  color: #1d2b33;
+}
+
+/* top navigation bar */
+#topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #1d2b33;
+  color: #e8dfca;
+  padding: 10px 24px;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  overflow: hidden;
+}
+#topbar a { color: #e8b04a; text-decoration: none; }
+#topbar a:hover { text-decoration: underline; }
+.home-link { font-weight: bold; }
+.topbar-links { float: right; }
+
+/* page layout: header, sidebar + content, footer */
+#wrapper {
+  width: 92%;
+  max-width: 1100px;
+  margin: 30px auto;
+  overflow: hidden;
+}
+
+#header {
+  border-bottom: 3px double #1d2b33;
+  margin-bottom: 24px;
+  padding-bottom: 10px;
+}
+#header h1 {
+  font-size: 64px;
+  margin: 0;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+}
+.eyebrow {
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #b5402a;
+  margin: 0;
+}
+.subtitle { font-style: italic; font-size: 19px; margin: 4px 0; }
+.jump { font-size: 15px; }
+
+.sidebar {
+  float: right;
+  width: 230px;
+  margin-left: 28px;
+  background-color: #fffdf7;
+  border: 2px solid #1d2b33;
+  padding: 14px 18px;
+  transform: rotate(1.2deg);
+  box-shadow: 5px 5px 0 #1d2b33;
+}
+.sidebar h3 { margin-top: 0; font-size: 18px; }
+.sidebar table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.sidebar td { border-bottom: 1px dotted #b8ad95; padding: 4px 0; }
+.sidebar td + td { text-align: right; font-weight: bold; }
+.note { font-size: 12px; color: #6b6455; }
+
+.content { overflow: hidden; }
+
+/* each section is styled like a ski run */
+.run {
+  background-color: rgba(255, 253, 247, 0.92);
+  border-left: 8px solid #3a8a4f;
+  padding: 6px 24px 16px;
+  margin-bottom: 26px;
+}
+.run.blue { border-left-color: #2f6fb3; }
+.run.black { border-left-color: #1d1d1d; }
+
+.marker {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+.circle { background-color: #3a8a4f; border-radius: 50%; }
+.square { background-color: #2f6fb3; }
+.diamond { background-color: #1d1d1d; transform: rotate(45deg) scale(0.85); }
+
+.wide-img { width: 100%; max-width: 640px; display: block; margin: 12px 0; border: 1px solid #d8cfba; }
+.caption { font-size: 14px; color: #6b6455; font-style: italic; }
+
+.gear { list-style-type: square; }
+ol { font-weight: bold; }
+ol ul { font-weight: normal; list-style-type: circle; }
+.tip {
+  background-color: #fbe9c6;
+  border: 1px dashed #c9902b;
+  padding: 8px 12px;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+}
+
+/* responsive 16:9 video box */
+.video-box {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+}
+.video-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.tableau-box { width: 100%; border: 1px solid #d8cfba; background-color: #fff; }
+
+.button-link {
+  display: inline-block;
+  background-color: #b5402a;
+  color: #fff;
+  padding: 6px 14px;
+  text-decoration: none;
+  font-family: "Trebuchet MS", sans-serif;
+  font-weight: bold;
+}
+.button-link:hover { background-color: #1d2b33; color: #fff; }
+
+#footer {
+  clear: both;
+  border-top: 3px double #1d2b33;
+  padding-top: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .sidebar { float: none; width: auto; margin: 0 0 24px; transform: none; }
+  #header h1 { font-size: 44px; }
+  .topbar-links { float: none; display: block; }
+}
