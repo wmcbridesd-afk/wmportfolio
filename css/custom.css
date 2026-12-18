@@ -1,0 +1,7 @@
+/* Small personal overrides on top of the Start Bootstrap "Resume" theme */
+.small-note { font-size: .9rem; color: #6c757d; font-style: italic; }
+.h-small { font-size: 2.2rem; }
+#sideNav .navbar-nav .nav-item:last-child .nav-link { border-top: 1px dashed rgba(255,255,255,.35); margin-top: .5rem; padding-top: .9rem; }
+.resume-section h3 { letter-spacing: .02em; }
+.dev-icons .list-inline-item { cursor: default; }
+::selection { background: #2c5f73; color: #fff; }
