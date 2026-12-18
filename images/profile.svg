@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#e9eff1"/>
+  <path d="M0 150 L48 96 L72 120 L112 70 L148 112 L170 92 L200 126 L200 200 L0 200 Z" fill="#2c5f73"/>
+  <path d="M112 70 L124 84 L116 82 L108 90 L100 84 Z" fill="#ffffff"/>
+  <path d="M48 96 L56 105 L50 104 L44 110 L40 105 Z" fill="#ffffff"/>
+  <text x="100" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#16303a" letter-spacing="2">WM</text>
+</svg>

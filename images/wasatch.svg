@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd3dc"/><stop offset="1" stop-color="#eef2ef"/></linearGradient></defs>
+  <rect width="600" height="300" fill="url(#sky)"/>
+  <path d="M0 210 L90 120 L140 160 L230 70 L300 140 L360 100 L450 170 L520 110 L600 170 L600 300 L0 300Z" fill="#7d98a3"/>
+  <path d="M230 70 L258 98 L244 96 L232 108 L220 96 L210 92Z M520 110 L540 130 L528 128 L516 138 L506 126Z M90 120 L108 138 L96 136 L86 144 L78 132Z" fill="#fff"/>
+  <path d="M0 250 L120 190 L200 230 L300 180 L420 240 L520 200 L600 230 L600 300 L0 300Z" fill="#3f5d68"/>
+  <path d="M300 180 C290 210 330 230 310 260 C300 280 320 290 316 300" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 6"/>
+  <g fill="#24363d"><path d="M40 300 l10 -34 l10 34z M60 300 l9 -28 l9 28z M540 300 l10 -36 l10 36z M565 300 l8 -26 l8 26z"/></g>
+  <text x="18" y="30" font-family="Georgia, serif" font-size="16" fill="#24363d">the Wasatch, roughly as I remember it</text>
+</svg>

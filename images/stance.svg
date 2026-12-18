@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260">
+  <rect width="640" height="260" fill="#fbf8f1"/>
+  <g stroke="#c9c2b0" stroke-width="1" fill="none">
+    <path d="M0 40 Q160 10 320 40 T640 40"/><path d="M0 220 Q160 250 320 220 T640 220"/>
+  </g>
+  <!-- board -->
+  <rect x="60" y="90" width="520" height="84" rx="42" fill="#1d2b33"/>
+  <rect x="74" y="100" width="492" height="64" rx="32" fill="none" stroke="#e8b04a" stroke-width="3" stroke-dasharray="10 6"/>
+  <!-- bindings -->
+  <g transform="translate(210 132) rotate(-15)"><rect x="-22" y="-44" width="44" height="88" rx="14" fill="#d94f2b"/><rect x="-14" y="-30" width="28" height="60" rx="8" fill="#f3efe6"/></g>
+  <g transform="translate(430 132) rotate(6)"><rect x="-22" y="-44" width="44" height="88" rx="14" fill="#d94f2b"/><rect x="-14" y="-30" width="28" height="60" rx="8" fill="#f3efe6"/></g>
+  <g font-family="Georgia, serif" fill="#1d2b33">
+    <text x="210" y="62" font-size="20" text-anchor="middle">front: +15°</text>
+    <text x="430" y="62" font-size="20" text-anchor="middle">back: −6°</text>
+    <text x="320" y="214" font-size="16" text-anchor="middle" fill="#6b6455">regular stance · left foot forward · 156 cm</text>
+  </g>
+  <path d="M210 72 L210 84" stroke="#1d2b33" stroke-width="2"/><path d="M430 72 L430 84" stroke="#1d2b33" stroke-width="2"/>
+</svg>
