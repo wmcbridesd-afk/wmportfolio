@@ -2,20 +2,20 @@
 
 body {
   margin: 0;
-  background-color: #f4efe3;
-  background-image: url("../images/topo.svg");
-  background-size: 400px 400px;
+  background-color: #f3f1e4;
+  background-image: url("../images/dots.svg");
+  background-size: 48px 48px;
   color: #2a2620;
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.6;
 }
 
-a { color: #b5402a; }
-a:hover { color: #1d2b33; }
+a { color: #c2411d; }
+a:hover { color: #1b1b1b; }
 
 h1, h2, h3 {
   font-family: "Trebuchet MS", "Gill Sans", sans-serif;
-  color: #1d2b33;
+  color: #1b1b1b;
 }
 
 /* top navigation bar */
@@ -23,14 +23,14 @@ h1, h2, h3 {
   position: sticky;
   top: 0;
   z-index: 10;
-  background-color: #1d2b33;
+  background-color: #1b1b1b;
   color: #e8dfca;
   padding: 10px 24px;
   font-family: "Trebuchet MS", sans-serif;
   font-size: 15px;
   overflow: hidden;
 }
-#topbar a { color: #e8b04a; text-decoration: none; }
+#topbar a { color: #ffd21f; text-decoration: none; }
 #topbar a:hover { text-decoration: underline; }
 .home-link { font-weight: bold; }
 .topbar-links { float: right; }
@@ -44,7 +44,7 @@ h1, h2, h3 {
 }
 
 #header {
-  border-bottom: 3px double #1d2b33;
+  border-bottom: 3px double #1b1b1b;
   margin-bottom: 24px;
   padding-bottom: 10px;
 }
@@ -59,7 +59,7 @@ h1, h2, h3 {
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: #b5402a;
+  color: #c2411d;
   margin: 0;
 }
 .subtitle { font-style: italic; font-size: 19px; margin: 4px 0; }
@@ -70,10 +70,10 @@ h1, h2, h3 {
   width: 230px;
   margin-left: 28px;
   background-color: #fffdf7;
-  border: 2px solid #1d2b33;
+  border: 2px solid #1b1b1b;
   padding: 14px 18px;
   transform: rotate(1.2deg);
-  box-shadow: 5px 5px 0 #1d2b33;
+  box-shadow: 5px 5px 0 #1b1b1b;
 }
 .sidebar h3 { margin-top: 0; font-size: 18px; }
 .sidebar table { width: 100%; border-collapse: collapse; font-size: 15px; }
@@ -86,11 +86,11 @@ h1, h2, h3 {
 /* each section is styled like a ski run */
 .run {
   background-color: rgba(255, 253, 247, 0.92);
-  border-left: 8px solid #3a8a4f;
+  border-left: 8px solid #4f8a2b;
   padding: 6px 24px 16px;
   margin-bottom: 26px;
 }
-.run.blue { border-left-color: #2f6fb3; }
+.run.blue { border-left-color: #2a7ab0; }
 .run.black { border-left-color: #1d1d1d; }
 
 .marker {
@@ -100,8 +100,8 @@ h1, h2, h3 {
   margin-right: 10px;
   vertical-align: middle;
 }
-.circle { background-color: #3a8a4f; border-radius: 50%; }
-.square { background-color: #2f6fb3; }
+.circle { background-color: #4f8a2b; border-radius: 50%; }
+.square { background-color: #2a7ab0; }
 .diamond { background-color: #1d1d1d; transform: rotate(45deg) scale(0.85); }
 
 .wide-img { width: 100%; max-width: 640px; display: block; margin: 12px 0; border: 1px solid #d8cfba; }
@@ -111,8 +111,8 @@ h1, h2, h3 {
 ol { font-weight: bold; }
 ol ul { font-weight: normal; list-style-type: circle; }
 .tip {
-  background-color: #fbe9c6;
-  border: 1px dashed #c9902b;
+  background-color: #fff3b0;
+  border: 1px dashed #b89400;
   padding: 8px 12px;
   font-family: "Courier New", monospace;
   font-size: 14px;
@@ -137,18 +137,18 @@ ol ul { font-weight: normal; list-style-type: circle; }
 
 .button-link {
   display: inline-block;
-  background-color: #b5402a;
+  background-color: #c2411d;
   color: #fff;
   padding: 6px 14px;
   text-decoration: none;
   font-family: "Trebuchet MS", sans-serif;
   font-weight: bold;
 }
-.button-link:hover { background-color: #1d2b33; color: #fff; }
+.button-link:hover { background-color: #1b1b1b; color: #fff; }
 
 #footer {
   clear: both;
-  border-top: 3px double #1d2b33;
+  border-top: 3px double #1b1b1b;
   padding-top: 8px;
   font-size: 14px;
   text-align: center;
