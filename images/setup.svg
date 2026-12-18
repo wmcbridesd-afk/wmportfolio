@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="640" height="300" fill="#eef3e6"/>
+  <circle cx="320" cy="150" r="120" fill="none" stroke="#b9c7a5" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="320" cy="150" r="46" fill="#1b1b1b"/>
+  <circle cx="320" cy="150" r="38" fill="#ffd21f"/>
+  <g stroke="#1b1b1b" stroke-width="1" opacity=".55">
+    <path d="M282 150 H358 M320 112 V188 M293 123 L347 177 M347 123 L293 177"/>
+  </g>
+  <g font-family="Trebuchet MS, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
+    <circle cx="320" cy="30" r="16" fill="#e4572e"/><text x="320" y="35" fill="#fff">A1</text>
+    <circle cx="440" cy="150" r="16" fill="#2a7ab0"/><text x="440" y="155" fill="#fff">B1</text>
+    <circle cx="320" cy="270" r="16" fill="#e4572e"/><text x="320" y="275" fill="#fff">A2</text>
+    <circle cx="200" cy="150" r="16" fill="#2a7ab0"/><text x="200" y="155" fill="#fff">B2</text>
+  </g>
+  <g font-family="Georgia, serif" font-size="14" fill="#3d4a33">
+    <text x="18" y="26">starting spots, top-down</text>
+    <text x="470" y="260">no boundaries:</text>
+    <text x="470" y="278">play goes 360°</text>
+  </g>
+  <path d="M336 44 Q360 90 350 112" fill="none" stroke="#1b1b1b" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#a)"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#1b1b1b"/></marker></defs>
+</svg>
